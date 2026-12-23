@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trang web giới thiệu bản thân tối giản được xây dựng bằng HTML5, CSS và JavaScript.">
+  <title>Giới thiệu cá nhân</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="#gioi-thieu">Hoàng Trần Bảo Thi</a>
+      <nav class="site-nav" aria-label="Điều hướng chính">
+        <ul>
+          <li><a href="#gioi-thieu">Giới thiệu</a></li>
+          <li><a href="#ky-nang">Kỹ năng</a></li>
+          <li><a href="#hoc-van">Học vấn</a></li>
+          <li><a href="#lien-he">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <!-- Giới thiệu -->
+    <section id="gioi-thieu" class="section hero">
+      <figure class="avatar-wrap">
+        <img
+          src="assets/avatar.svg"
+          alt="Ảnh chân dung của Hoàng Trần Bảo Thi (ảnh mẫu, thay thế sau)"
+          width="140"
+          height="140"
+          class="avatar"
+        >
+      </figure>
+
+      <div class="hero-content">
+        <p class="eyebrow">Sinh viên Công nghệ thông tin · [Năm học]</p>
+        <h1>Hoàng Trần Bảo Thi</h1>
+        <p class="lead">
+          Xin chào! Đây là trang web giới thiệu bản thân ngắn gọn về thông tin cá nhân,
+          kỹ năng học tập và cách liên hệ với tôi. Toàn bộ nội dung mẫu sẽ được cập nhật sau.
+        </p>
+        <p>
+          Tôi đang theo học ngành <strong>[Tên ngành]</strong> tại <strong>[Tên trường]</strong>,
+          với mối quan tâm chính là [lĩnh vực quan tâm, ví dụ: phát triển web, phần mềm, dữ liệu].
+        </p>
+
+        <ul class="inline-links" aria-label="Liên kết nhanh">
+          <li><a href="mailto:email@example.com">Email</a></li>
+          <li><a href="https://github.com/username" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/username" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="#lien-he">Gửi tin nhắn</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Kỹ năng & Sở thích -->
+    <section id="ky-nang" class="section">
+      <h2>Kỹ năng &amp; Định hướng</h2>
+      <p class="section-intro">
+        Một số kỹ năng cơ bản, công cụ đang sử dụng và mục tiêu học tập trong thời gian tới.
+      </p>
+
+      <div class="two-col">
+        <div>
+          <h3>Kỹ năng</h3>
+          <ul class="simple-list">
+            <li>HTML5 ngữ nghĩa &amp; CSS responsive</li>
+            <li>JavaScript cơ bản (DOM, sự kiện)</li>
+            <li>Git &amp; GitHub (quản lý mã nguồn)</li>
+            <li>[Kỹ năng khác cần bổ sung]</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Mục tiêu ngắn hạn</h3>
+          <ol class="simple-list">
+            <li>Hoàn thiện kiến thức nền tảng về web</li>
+            <li>Xây dựng thêm [2–3] dự án nhỏ thực tế</li>
+            <li>Cải thiện tiếng Anh chuyên ngành</li>
+            <li>[Mục tiêu khác cần bổ sung]</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bảng học vấn / thông tin -->
+    <section id="hoc-van" class="section">
+      <h2>Học vấn &amp; Hoạt động</h2>
+      <p class="section-intro">
+        Tóm tắt quá trình học tập và các hoạt động hoặc dự án tiêu biểu.
+      </p>
+
+      <div class="table-wrap" role="region" aria-label="Bảng học vấn và hoạt động" tabindex="0">
+        <table>
+          <caption>Thông tin học vấn và dự án mẫu (vuốt ngang nếu màn hình nhỏ)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Thời gian</th>
+              <th scope="col">Nội dung</th>
+              <th scope="col">Đơn vị / Ghi chú</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>[2024 – nay]</td>
+              <td>[Tên ngành học / Bậc học]</td>
+              <td>[Tên trường]</td>
+            </tr>
+            <tr>
+              <td>[Năm]</td>
+              <td>[Tên đồ án / Dự án nhỏ]</td>
+              <td>[Vai trò hoặc công nghệ sử dụng]</td>
+            </tr>
+            <tr>
+              <td>[Năm]</td>
+              <td>[Hoạt động / Chứng chỉ]</td>
+              <td>[Tổ chức cấp hoặc câu lạc bộ]</td>
+            </tr>
+            <tr>
+              <td>[2021 – 2024]</td>
+              <td>Trung học phổ thông</td>
+              <td>[Tên trường THPT]</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Liên hệ -->
+    <section id="lien-he" class="section">
+      <h2>Liên hệ</h2>
+      <p class="section-intro">
+        Bạn có thể liên hệ trực tiếp qua
+        <a href="mailto:email@example.com">email@example.com</a>
+        hoặc điền biểu mẫu đơn giản bên dưới.
+      </p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Họ và tên</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Nguyễn Văn A"
+              required
+              autocomplete="name"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="ban@example.com"
+              required
+              autocomplete="email"
+            >
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Nội dung</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="Nhập lời nhắn của bạn..."
+            required
+          ></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Gửi lời nhắn</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <p class="form-note">
+          Lưu ý: Biểu mẫu này chỉ kiểm tra và xác nhận ở phía trình duyệt (trang tĩnh trên GitHub Pages).
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Hoàng Trần Bảo Thi.</p>
+      <a href="#gioi-thieu">Lên đầu trang &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
